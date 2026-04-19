@@ -1,0 +1,230 @@
+{
+  "hospitals": [
+    {
+      "id": "h1",
+      "name": "Serampore Sub-Divisional Hospital",
+      "address": "Strand Road, Serampore, Hooghly – 712201",
+      "phone": "033-2762-1234",
+      "hours": "24 Hours",
+      "emergency": true,
+      "departments": [
+        {
+          "id": "h1d1",
+          "name": "Cardiology",
+          "doctors": [
+            {
+              "id": "h1d1doc1",
+              "name": "Dr. Sunil Kumar Banerjee",
+              "specialty": "Interventional Cardiologist",
+              "available": "Mon–Fri, 10 AM–2 PM"
+            },
+            {
+              "id": "h1d1doc2",
+              "name": "Dr. Priya Mukherjee",
+              "specialty": "Clinical Cardiologist",
+              "available": "Tue–Sat, 11 AM–3 PM"
+            }
+          ]
+        },
+        {
+          "id": "h1d2",
+          "name": "General Medicine",
+          "doctors": [
+            {
+              "id": "h1d2doc1",
+              "name": "Dr. Arun Chatterjee",
+              "specialty": "General Physician",
+              "available": "Mon–Sat, 9 AM–1 PM"
+            },
+            {
+              "id": "h1d2doc2",
+              "name": "Dr. Rupa Das",
+              "specialty": "Internal Medicine",
+              "available": "Mon–Fri, 2 PM–6 PM"
+            }
+          ]
+        },
+        {
+          "id": "h1d3",
+          "name": "Paediatrics",
+          "doctors": [
+            {
+              "id": "h1d3doc1",
+              "name": "Dr. Mousumi Ghosh",
+              "specialty": "Paediatrician",
+              "available": "Mon–Sat, 10 AM–1 PM"
+            },
+            {
+              "id": "h1d3doc2",
+              "name": "Dr. Rajesh Paul",
+              "specialty": "Neonatologist",
+              "available": "Tue & Thu, 3 PM–6 PM"
+            }
+          ]
+        },
+        {
+          "id": "h1d4",
+          "name": "Orthopaedics",
+          "doctors": [
+            {
+              "id": "h1d4doc1",
+              "name": "Dr. Santanu Roy",
+              "specialty": "Orthopaedic Surgeon",
+              "available": "Mon, Wed, Fri, 11 AM–2 PM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "name": "Walsh Hospital (Christian Medical)",
+      "address": "Carey Road, Serampore, Hooghly – 712201",
+      "phone": "033-2762-5678",
+      "hours": "8 AM – 8 PM (OPD), 24×7 Emergency",
+      "emergency": true,
+      "departments": [
+        {
+          "id": "h2d1",
+          "name": "Surgery",
+          "doctors": [
+            {
+              "id": "h2d1doc1",
+              "name": "Dr. James Anand",
+              "specialty": "General Surgeon",
+              "available": "Mon–Fri, 9 AM–12 PM"
+            },
+            {
+              "id": "h2d1doc2",
+              "name": "Dr. Sonia George",
+              "specialty": "Laparoscopic Surgeon",
+              "available": "Mon, Wed, Fri, 2 PM–5 PM"
+            }
+          ]
+        },
+        {
+          "id": "h2d2",
+          "name": "Gynaecology & Obstetrics",
+          "doctors": [
+            {
+              "id": "h2d2doc1",
+              "name": "Dr. Mary Chacko",
+              "specialty": "Gynaecologist & Obstetrician",
+              "available": "Mon–Sat, 10 AM–1 PM"
+            },
+            {
+              "id": "h2d2doc2",
+              "name": "Dr. Leena Samuel",
+              "specialty": "High-Risk Pregnancy",
+              "available": "Tue & Thu, 2 PM–5 PM"
+            }
+          ]
+        },
+        {
+          "id": "h2d3",
+          "name": "Ophthalmology",
+          "doctors": [
+            {
+              "id": "h2d3doc1",
+              "name": "Dr. Thomas Mathew",
+              "specialty": "Eye Surgeon",
+              "available": "Mon–Fri, 9 AM–1 PM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h3",
+      "name": "Mahesh Primary Health Centre",
+      "address": "Mahesh GT Road, Serampore, Hooghly – 712202",
+      "phone": "033-2680-3456",
+      "hours": "8 AM – 2 PM (Mon–Sat)",
+      "emergency": false,
+      "departments": [
+        {
+          "id": "h3d1",
+          "name": "General OPD",
+          "doctors": [
+            {
+              "id": "h3d1doc1",
+              "name": "Dr. Bimal Sarkar",
+              "specialty": "General Physician",
+              "available": "Mon–Sat, 8 AM–12 PM"
+            },
+            {
+              "id": "h3d1doc2",
+              "name": "Dr. Suparna Dey",
+              "specialty": "Community Health Specialist",
+              "available": "Tue & Thu, 9 AM–1 PM"
+            }
+          ]
+        },
+        {
+          "id": "h3d2",
+          "name": "Maternal & Child Health",
+          "doctors": [
+            {
+              "id": "h3d2doc1",
+              "name": "Dr. Nilima Roy",
+              "specialty": "MCH Specialist",
+              "available": "Mon, Wed, Fri, 9 AM–12 PM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h4",
+      "name": "Uttarpara State General Hospital",
+      "address": "N.S. Avenue, Uttarpara, Hooghly – 712258",
+      "phone": "033-2663-7890",
+      "hours": "24 Hours",
+      "emergency": true,
+      "departments": [
+        {
+          "id": "h4d1",
+          "name": "Neurology",
+          "doctors": [
+            {
+              "id": "h4d1doc1",
+              "name": "Dr. Amitabha Sen",
+              "specialty": "Neurologist",
+              "available": "Mon–Fri, 10 AM–2 PM"
+            }
+          ]
+        },
+        {
+          "id": "h4d2",
+          "name": "Dermatology",
+          "doctors": [
+            {
+              "id": "h4d2doc1",
+              "name": "Dr. Swati Bose",
+              "specialty": "Dermatologist",
+              "available": "Mon–Sat, 9 AM–12 PM"
+            },
+            {
+              "id": "h4d2doc2",
+              "name": "Dr. Partha Chakraborty",
+              "specialty": "Cosmetology",
+              "available": "Wed & Fri, 3 PM–6 PM"
+            }
+          ]
+        },
+        {
+          "id": "h4d3",
+          "name": "ENT",
+          "doctors": [
+            {
+              "id": "h4d3doc1",
+              "name": "Dr. Kakali Mitra",
+              "specialty": "ENT Specialist",
+              "available": "Tue & Thu, 10 AM–1 PM"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

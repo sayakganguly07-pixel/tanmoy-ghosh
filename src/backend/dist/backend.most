@@ -1,0 +1,40 @@
+// Version: 1.0.0
+type Complaint__445010592 =
+  {
+    contact : Text;
+    description : Text;
+    id : SubmissionId__741433157;
+    name : Text;
+    subject : Text;
+    timestamp : Timestamp__301639476
+  };
+type EventKind__332813261 = {#cultural; #sports};
+type EventParticipation__925846072 =
+  {
+    contact : Text;
+    eventName : Text;
+    id : SubmissionId__741433157;
+    kind : EventKind__332813261;
+    name : Text;
+    timestamp : Timestamp__301639476
+  };
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type SubmissionId__741433157 = Nat;
+type Timestamp__301639476 = Int;
+actor {
+  stable complaints :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Complaint__445010592]];
+      var elementIndex : Nat__490723111
+    };
+  stable var nextComplaintId : Nat;
+  stable var nextParticipationId : Nat;
+  stable participations :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?EventParticipation__925846072]];
+      var elementIndex : Nat__490723111
+    }
+};

@@ -1,0 +1,96 @@
+{
+  "cultural": [
+    {
+      "id": "c1",
+      "title": "Durga Puja Community Celebration",
+      "date": "2026-10-01",
+      "time": "6:00 PM",
+      "venue": "Serampore Town Hall",
+      "description": "Annual Durga Puja celebration with cultural programs, music, and community feast. Open to all residents of Serampore constituency.",
+      "category": "cultural"
+    },
+    {
+      "id": "c2",
+      "title": "Independence Day Cultural Program",
+      "date": "2026-08-15",
+      "time": "9:00 AM",
+      "venue": "Netaji Subhash Park, Serampore",
+      "description": "Patriotic performances, flag hoisting, and cultural dances celebrating India's Independence Day with community participation.",
+      "category": "cultural"
+    },
+    {
+      "id": "c3",
+      "title": "Rabindra Jayanti Utsav",
+      "date": "2026-05-09",
+      "time": "4:00 PM",
+      "venue": "Serampore College Auditorium",
+      "description": "Musical tribute to Rabindranath Tagore with Rabindra Sangeet, dance performances, and recitations by local artists.",
+      "category": "cultural"
+    },
+    {
+      "id": "c4",
+      "title": "Winter Cultural Fair",
+      "date": "2026-12-20",
+      "time": "5:00 PM",
+      "venue": "Serampore Riverside Grounds",
+      "description": "A grand winter fair featuring local artisans, folk music, street food, and interactive cultural exhibitions.",
+      "category": "cultural"
+    },
+    {
+      "id": "c5",
+      "title": "Kali Puja Community Gathering",
+      "date": "2026-11-01",
+      "time": "7:00 PM",
+      "venue": "Serampore Kali Mandir",
+      "description": "Communal gathering for Kali Puja with prayers, lamps, and traditional cultural programs for all community members.",
+      "category": "cultural"
+    }
+  ],
+  "sports": [
+    {
+      "id": "s1",
+      "title": "Serampore Football Championship",
+      "date": "2026-09-15",
+      "time": "7:00 AM",
+      "venue": "Serampore Maidan",
+      "description": "Annual inter-ward football tournament. Teams from all wards of Serampore constituency compete for the Tanmoy Ghosh Trophy.",
+      "category": "sports"
+    },
+    {
+      "id": "s2",
+      "title": "Cricket Premier League 2026",
+      "date": "2026-07-20",
+      "time": "8:00 AM",
+      "venue": "Serampore Stadium Ground",
+      "description": "Serampore's biggest cricket tournament featuring 16 teams across constituency wards. Open registration for all age groups.",
+      "category": "sports"
+    },
+    {
+      "id": "s3",
+      "title": "Kabaddi & Wrestling Open",
+      "date": "2026-08-05",
+      "time": "9:00 AM",
+      "venue": "Mahesh Sports Complex",
+      "description": "Traditional sports meet showcasing kabaddi and kushti (wrestling). Prizes for winners and participants in all categories.",
+      "category": "sports"
+    },
+    {
+      "id": "s4",
+      "title": "Constituency Running Marathon",
+      "date": "2026-10-18",
+      "time": "6:00 AM",
+      "venue": "Starting: Serampore Station Gate",
+      "description": "5km and 10km run through the scenic Hooghly riverfront. Open to citizens of all ages. Medals for all finishers.",
+      "category": "sports"
+    },
+    {
+      "id": "s5",
+      "title": "Youth Badminton Tournament",
+      "date": "2026-11-10",
+      "time": "10:00 AM",
+      "venue": "Serampore Indoor Sports Hall",
+      "description": "Open badminton tournament for youth aged 12–25. Single and doubles categories. Registration closes 7 days before event.",
+      "category": "sports"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "overview": "A community-centric personal profile and utility app for the Serampore constituency, featuring Tanmoy Ghosh's profile, local development works, traffic map, weather, events, healthcare directory, and a public complaint form.",
+  "features": [
+    "About Tanmoy Ghosh with biography, vision, and image gallery",
+    "Development Works card list with Completed/Ongoing status tags",
+    "Live traffic map centered on Serampore (Google Maps + Traffic Layer)",
+    "Complaint form with validation and success confirmation",
+    "Windy.com embedded weather widget for Serampore",
+    "Cultural Events with participation sign-up form",
+    "Sports Events with participation sign-up form",
+    "Searchable healthcare directory (hospitals, departments, doctors)"
+  ],
+  "category": "community-civic",
+  "tags": [
+    "community",
+    "civic",
+    "profile",
+    "events",
+    "healthcare",
+    "weather",
+    "maps",
+    "serampore"
+  ],
+  "last_updated": "2026-04-19T10:47:15.636Z"
+}

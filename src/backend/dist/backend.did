@@ -1,0 +1,37 @@
+type Timestamp = int;
+type SubmissionId = nat;
+type EventParticipation = 
+ record {
+   contact: text;
+   eventName: text;
+   id: SubmissionId;
+   kind: EventKind;
+   name: text;
+   timestamp: Timestamp;
+ };
+type EventKind = 
+ variant {
+   cultural;
+   sports;
+ };
+type Complaint = 
+ record {
+   contact: text;
+   description: text;
+   id: SubmissionId;
+   name: text;
+   subject: text;
+   timestamp: Timestamp;
+ };
+service : {
+  listAllParticipations: () -> (vec EventParticipation) query;
+  listComplaints: () -> (vec Complaint) query;
+  listCulturalParticipations: () -> (vec EventParticipation) query;
+  listSportsParticipations: () -> (vec EventParticipation) query;
+  submitComplaint: (name: text, contact: text, subject: text, description:
+   text) -> (SubmissionId);
+  submitCulturalParticipation: (name: text, contact: text, eventName:
+   text) -> (SubmissionId);
+  submitSportsParticipation: (name: text, contact: text, eventName: text) ->
+   (SubmissionId);
+}
